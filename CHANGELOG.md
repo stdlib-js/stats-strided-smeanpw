@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-17)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`8e4739e`](https://github.com/stdlib-js/stdlib/commit/8e4739e9bc6754b4a1a93741a606b83ef6567e60) - **refactor:** use `constants/float32/nan` in `stats/strided/smeanpw` [(#17579)](https://github.com/stdlib-js/stdlib/pull/17579) _(by Kartik)_
 -   [`1f1a165`](https://github.com/stdlib-js/stdlib/commit/1f1a165288861d663f7fbbab656eb94d2e471ade) - **bench:** refactor to use dynamic memory allocation in `stats/strided/smeanpw` [(#13984)](https://github.com/stdlib-js/stdlib/pull/13984) _(by Arjan-P)_
 -   [`d6c72a0`](https://github.com/stdlib-js/stdlib/commit/d6c72a042cca76e97759951cdbf89375b784e16a) - **bench:** refactor to use string interpolation in `stats/strided` [(#11359)](https://github.com/stdlib-js/stdlib/pull/11359) _(by Karan Anand)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Arjan-P
 -   Karan Anand
+-   Kartik
 
 </section>
 
